@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "THE S&P Smart Parking System",
-  shortName: "THE S&P PARKING",
-  developer: "Milad Hanifi",
+  shortName: "S&P Parking",
+  developer: "Milad Hanifi & Lemar Hanifi",
   role: "Computer Engineering / Software Developer",
   description:
     "A modern mobile parking solution designed to simplify parking discovery, location tracking, reservation, and navigation through an intuitive digital experience.",
@@ -19,6 +19,7 @@ export const siteConfig = {
     { label: "Features", href: "#features" },
     { label: "Technology", href: "#technology" },
     { label: "Screenshots", href: "#screenshots" },
+
     { label: "About", href: "#developer" }
   ]
 } as const
